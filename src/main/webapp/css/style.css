@@ -1,0 +1,440 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+
+    overflow-x:hidden;
+
+    position:relative;
+
+}
+
+/* ==========================
+        Background Animation
+========================== */
+
+.background{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    top:0;
+
+    left:0;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+.circle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    animation:float 10s infinite ease-in-out;
+
+}
+
+.c1{
+
+    width:250px;
+
+    height:250px;
+
+    left:-80px;
+
+    top:-80px;
+
+}
+
+.c2{
+
+    width:300px;
+
+    height:300px;
+
+    right:-120px;
+
+    bottom:-120px;
+
+    animation-delay:2s;
+
+}
+
+.c3{
+
+    width:180px;
+
+    height:180px;
+
+    top:50%;
+
+    left:65%;
+
+    animation-delay:4s;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-35px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+/* ==========================
+        Main Card
+========================== */
+
+.container{
+
+    width:850px;
+
+    max-width:95%;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.35);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    animation:popup .8s ease;
+
+}
+
+@keyframes popup{
+
+from{
+
+opacity:0;
+
+transform:translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================
+        Header
+========================== */
+
+.header{
+
+text-align:center;
+
+margin-bottom:35px;
+
+}
+
+.header i{
+
+font-size:60px;
+
+color:#ffd700;
+
+margin-bottom:10px;
+
+animation:flash 1.5s infinite;
+
+}
+
+@keyframes flash{
+
+50%{
+
+transform:scale(1.2);
+
+}
+
+}
+
+.header h1{
+
+color:#fff;
+
+font-size:38px;
+
+font-weight:700;
+
+letter-spacing:1px;
+
+}
+
+.header h3{
+
+margin-top:10px;
+
+color:#d9f3ff;
+
+font-weight:500;
+
+}
+
+.header p{
+
+margin-top:8px;
+
+color:#ddd;
+
+font-size:14px;
+
+}
+
+/* ==========================
+        Form
+========================== */
+
+.row{
+
+display:flex;
+
+gap:20px;
+
+}
+
+.input-box{
+
+margin-bottom:22px;
+
+flex:1;
+
+}
+
+.input-box label{
+
+display:block;
+
+margin-bottom:8px;
+
+font-weight:600;
+
+color:#fff;
+
+}
+
+.input-box label i{
+
+margin-right:8px;
+
+color:#ffd700;
+
+}
+
+input,
+select{
+
+width:100%;
+
+padding:14px;
+
+border:none;
+
+outline:none;
+
+border-radius:12px;
+
+background:rgba(255,255,255,.92);
+
+font-size:15px;
+
+transition:.3s;
+
+}
+
+input:focus,
+select:focus{
+
+transform:scale(1.02);
+
+box-shadow:0 0 18px rgba(0,170,255,.6);
+
+}
+
+/* ==========================
+        Button
+========================== */
+
+button{
+
+width:100%;
+
+padding:16px;
+
+margin-top:12px;
+
+border:none;
+
+border-radius:15px;
+
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+
+color:white;
+
+font-size:18px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+button:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 15px 30px rgba(0,114,255,.5);
+
+}
+
+button i{
+
+margin-right:10px;
+
+}
+
+/* ==========================
+        Responsive
+========================== */
+
+@media(max-width:768px){
+
+.container{
+
+padding:25px;
+
+}
+
+.row{
+
+flex-direction:column;
+
+gap:0;
+
+}
+
+.header h1{
+
+font-size:30px;
+
+}
+
+.header i{
+
+font-size:50px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.container{
+
+padding:18px;
+
+}
+
+.header h1{
+
+font-size:24px;
+
+}
+
+.header h3{
+
+font-size:16px;
+
+}
+
+button{
+
+font-size:16px;
+
+}
+
+}
+
+.payment-box{
+
+margin-top:35px;
+
+padding:20px;
+
+background:#f8f9fa;
+
+border-radius:15px;
+
+text-align:center;
+
+}
+
+.payment-box img{
+
+width:180px;
+
+margin:15px 0;
+
+}
+
+.demo{
+
+color:red;
+
+font-weight:bold;
+
+}

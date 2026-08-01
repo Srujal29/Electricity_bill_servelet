@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Electricity Bill Management System</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background">
+
+<div class="circle c1"></div>
+<div class="circle c2"></div>
+<div class="circle c3"></div>
+
+</div>
+
+<div class="container">
+
+<div class="header">
+
+<i class="fa-solid fa-bolt"></i>
+
+<h1>Electricity Bill</h1>
+
+<h3>Electricity Billing Management System</h3>
+
+<p>Student Demo Project</p>
+
+</div>
+
+<form action="ElectricityServlet" method="post">
+
+<div class="input-box">
+
+<label>
+
+<i class="fa-solid fa-user"></i>
+
+Consumer Name
+
+</label>
+
+<input
+type="text"
+name="name"
+placeholder="Enter Consumer Name"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+<i class="fa-solid fa-id-card"></i>
+
+Consumer Number
+
+</label>
+
+<input
+type="text"
+name="consumerNo"
+placeholder="Example : 4589632145"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+<i class="fa-solid fa-gauge-high"></i>
+
+Meter Number
+
+</label>
+
+<input
+type="text"
+name="meterNo"
+placeholder="Example : MTR458963"
+required>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>
+
+<i class="fa-solid fa-calendar"></i>
+
+Billing Month
+
+</label>
+
+<select name="month">
+
+<option>January</option>
+<option>February</option>
+<option>March</option>
+<option>April</option>
+<option>May</option>
+<option>June</option>
+<option selected>July</option>
+<option>August</option>
+<option>September</option>
+<option>October</option>
+<option>November</option>
+<option>December</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+<i class="fa-solid fa-calendar-days"></i>
+
+Billing Year
+
+</label>
+
+<input
+type="number"
+name="year"
+value="2026"
+required>
+
+</div>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+<i class="fa-solid fa-bolt"></i>
+
+Units Consumed
+
+</label>
+
+<input
+type="number"
+name="units"
+placeholder="Enter Units"
+required>
+
+</div>
+
+<button>
+
+<i class="fa-solid fa-calculator"></i>
+
+Calculate Bill
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
